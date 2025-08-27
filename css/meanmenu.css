@@ -1,0 +1,159 @@
+/* ------------------------------
+   MeanMenu - Mobile Navigation
+   Responsive Fix
+--------------------------------*/
+
+/* Hide hamburger until needed */
+a.meanmenu-reveal {
+	display: none;
+}
+
+/* Navigation bar container */
+.mean-container .mean-bar {
+	width: 100%;
+	position: relative;
+	padding: 8px 15px;
+	min-height: 42px;
+	z-index: 999999;
+	background: #fff;
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	margin-top: 0;
+}
+
+/* Hamburger button */
+.mean-container a.meanmenu-reveal {
+	width: 40px;
+	height: 40px;
+	position: absolute;
+	top: -47px;
+	right: 15px;
+	cursor: pointer;
+	text-indent: -9999em;
+	display: block;
+}
+
+.mean-container a.meanmenu-reveal span {
+	display: block;
+	background: #000;
+	height: 4px;
+		margin: 4px 4px;
+	border-radius: 2px;
+}
+
+/* Navigation wrapper */
+.mean-container .mean-nav {
+	width: 100%;
+	margin-top: 10px;
+}
+
+.mean-container .mean-nav ul {
+	margin: 0;
+	padding: 0;
+	list-style: none;
+}
+
+.mean-container .mean-nav ul li {
+	width: 100%;
+	position: relative;
+}
+
+/* Main links */
+.mean-container .mean-nav ul li a {
+	display: block;
+	width: 100%;
+	padding: 12px 15px;
+	color: #000;
+	border-bottom: 1px solid rgba(0, 0, 0, 0.1);
+	text-decoration: none;
+	text-transform: uppercase;
+	font-size: 15px;
+	margin: 0;
+	/* 🚀 removed problematic margins */
+}
+
+.mean-container .mean-nav ul li a:hover {
+	background: rgba(0, 0, 0, 0.05);
+}
+
+/* Submenus */
+.mean-container .mean-nav ul li li a {
+	padding-left: 30px;
+	font-size: 14px;
+}
+
+.mean-container .mean-nav ul li li li a {
+	padding-left: 45px;
+}
+
+/* Expand button (+/-) */
+.mean-container .mean-nav ul li a.mean-expand {
+	width: 40px;
+	height: 40px;
+	border: none !important;
+	padding: 0 !important;
+	line-height: 40px;
+	text-align: center;
+	position: absolute;
+	right: 0;
+	top: 0;
+	z-index: 2;
+	font-weight: 700;
+	background: none !important;
+}
+
+/* Responsive breakpoints */
+@media (max-width: 991px) {
+	.mean-container .mean-nav ul li a {
+		font-size: 14px;
+		padding: 10px 12px;
+	}
+		.mean-container .mean-bar {
+			width: 100%;
+			position: relative;
+			/* padding: 8px 15px; */
+			min-height: 42px;
+			z-index: 999999;
+			background: #fff;
+			display: flex;
+			align-items: center;
+			justify-content: space-between;
+			margin-top: 0;
+		}
+				.flexslider {
+					margin: 80px 0 0px;
+					background: #fff;
+					position: relative;
+					zoom: 1;
+				}
+}
+
+@media (max-width: 767px) {
+	.mean-container .mean-nav ul li a {
+		font-size: 13px;
+		padding: 8px 55px;
+	}
+		.mean-container .mean-bar {
+			width: 107%;
+			position: relative;
+			/* padding: 8px 15px; */
+			min-height: 42px;
+			z-index: 999999;
+			background: #fff;
+			display: flex;
+			align-items: center;
+			justify-content: space-between;
+			margin-bottom: -42px;
+				margin-left: -34px;
+		}
+				.flexslider {
+					margin: 80px 0 0px;
+					background: #fff;
+					position: relative;
+					zoom: 1;
+				}
+				.mean-bar{
+					right: 20px;
+				}
+}
